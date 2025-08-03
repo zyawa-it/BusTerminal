@@ -1,6 +1,6 @@
 ﻿namespace BusStation.Core.Entities;
 
-public class Trip
+public class Trip : Entity
 {
     public DateTime DepartureTime { get; set; }
     public DateTime ArrivalTime { get; set; }

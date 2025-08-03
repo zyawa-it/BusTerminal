@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BusStation.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe69ab42686eee3a9edc6b42fc2da07befb9966d")]
 [assembly: System.Reflection.AssemblyProductAttribute("BusStation.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BusStation.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
