@@ -1,5 +1,5 @@
 ﻿namespace BusStation.Shared.DTOs.Auth;
 
-public record AuthResponseDto(
+public sealed record AuthResponseDto(
     string Token,
     DateTime Expiration);

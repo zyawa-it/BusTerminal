@@ -4,8 +4,6 @@ namespace BusStation.Shared.DTOs.Auth;
 
 public sealed record RegisterDto
 {
-
-
     [Required, EmailAddress] 
     public string Email { get; init; }
     
