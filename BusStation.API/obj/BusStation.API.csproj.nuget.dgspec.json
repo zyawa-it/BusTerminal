@@ -132,6 +132,9 @@
             "projectReferences": {
               "C:\\Users\\ZyawaWin\\RiderProjects\\BusTerminal\\BusStation.Core\\BusStation.Core.csproj": {
                 "projectPath": "C:\\Users\\ZyawaWin\\RiderProjects\\BusTerminal\\BusStation.Core\\BusStation.Core.csproj"
+              },
+              "C:\\Users\\ZyawaWin\\RiderProjects\\BusTerminal\\BusStation.Shared\\BusStation.Shared.csproj": {
+                "projectPath": "C:\\Users\\ZyawaWin\\RiderProjects\\BusTerminal\\BusStation.Shared\\BusStation.Shared.csproj"
               }
             }
           }
@@ -151,6 +154,16 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[15.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.18, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

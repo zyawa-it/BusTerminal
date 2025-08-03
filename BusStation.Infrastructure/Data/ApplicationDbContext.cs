@@ -1,10 +1,11 @@
-﻿using BusStation.Core.Entities;
+﻿using BusStation.Application.Interfaces;
+using BusStation.Core.Entities;
 using BusStation.Core.Enums;
 using Microsoft.EntityFrameworkCore;
 
 namespace BusStation.Infrastructure.Data;
 
-public class ApplicationDbContext : DbContext
+public class ApplicationDbContext : DbContext, IApplicationDbContext
 {
     public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options) { }
 
