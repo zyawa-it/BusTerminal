@@ -1,12 +1,14 @@
 ﻿using BusStation.Application.Interfaces;
 using BusStation.Core.Entities;
 using BusStation.Shared.DTOs.Buses;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace BusStation.API.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
+[Authorize]
 public class BusesController(IBusService busService) : ControllerBase
 {
     private readonly IBusService _busService = busService;

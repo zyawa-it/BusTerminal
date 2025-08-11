@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BusStation.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe69ab42686eee3a9edc6b42fc2da07befb9966d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+604455a47b2967184b0ed5c20406d1219ccb880d")]
 [assembly: System.Reflection.AssemblyProductAttribute("BusStation.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BusStation.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
