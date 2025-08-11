@@ -1,0 +1,12 @@
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\bin\Debug\net8.0\BusStation.Shared.deps.json
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\bin\Debug\net8.0\BusStation.Shared.dll
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\bin\Debug\net8.0\BusStation.Shared.pdb
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.AssemblyInfoInputs.cache
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.AssemblyInfo.cs
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.csproj.CoreCompileInputs.cache
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.sourcelink.json
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.dll
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\refint\BusStation.Shared.dll
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\BusStation.Shared.pdb
+C:\Users\ZyawaWin\RiderProjects\BusTerminal\BusStation.Shared\obj\Debug\net8.0\ref\BusStation.Shared.dll
